@@ -1,4 +1,3 @@
 # Diagrama de Clases
 
-
-<img width="979" height="933" alt="Diagrama sin título drawio" src="https://github.com/user-attachments/assets/bc7e8772-5f44-4123-8312-d17c02f20fff" />
+<img width="978" height="733" alt="Diagrama sin título drawio" src="https://github.com/user-attachments/assets/13db397d-c8bc-469c-a9d1-3272bd0b086a" />
