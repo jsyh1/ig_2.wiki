@@ -29,3 +29,6 @@ BateriaComponent o-- Component : component
 Concrete --> Dron : utiliza
 
 @enduml
+
+
+<img width="673" height="366" alt="image" src="https://github.com/user-attachments/assets/b9c80d9a-a02f-4a21-bd4a-8d17dcbcf295" />
